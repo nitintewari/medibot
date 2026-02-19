@@ -38,13 +38,13 @@ User Query
 
 ## ✨ Features
 
-### Base (AIwithhassan/medical-chatbot)
+### Base
 - RAG pipeline with LangChain
 - FAISS vector store for fast similarity search
 - Mistral-7B via HuggingFace for answer generation
 - Streamlit conversational interface
 
-### 🆕 Added by Nitin Tewari
+### 
 | Feature | Description |
 |---|---|
 | **spaCy NER** | Extracts medical symptoms from free text using PhraseMatcher |
