@@ -146,5 +146,3 @@ MS Data Science, Indiana University Bloomington
 
 ---
 
-## 📄 License
-MIT — Base repo credit: [AIwithhassan/medical-chatbot](https://github.com/AIwithhassan/medical-chatbot)
